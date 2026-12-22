@@ -20,3 +20,9 @@ The fictional activity-book editor and clear-line art director reviewed the prev
 ## Second-pass acceptance
 
 Review the live site at 390px: characters must be recognizable, limbs attached, bag and shoe contact readable, map branches clear, captions sufficient, no horizontal overflow, and every link navigable.
+
+## Second-pass result
+
+Both independent reviewers accepted the revision. The activity-book editor suggested keeping one brief safety cue, which was added before the first drop. The art director examined the eight-person cast and the regenerated pop-and-catch drawing and accepted the anatomy and action. The second image in Both feet was mirrored on the art director's recommendation to make the opposite foot visually distinct.
+
+Mobile QA against the deployed page at 390 × 844 found a cached stylesheet mismatch. A versioned stylesheet and script fixed it. Re-check confirmed the visible sheet and illustrations, all five routes, zero horizontal overflow, navigation from toe stall through both branches to circle play, browser back, and return to the map. No human completion or score tracking remains.

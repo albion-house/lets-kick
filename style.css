@@ -39,6 +39,8 @@ h1{font-size:clamp(2.1rem,8vw,3.5rem)}
 .panels{display:grid;grid-template-columns:1fr;gap:22px;max-width:440px;margin:auto}
 figure{margin:0}
 .panels figure img{width:100%;height:auto;max-height:420px;object-fit:contain;display:block;mix-blend-mode:multiply}
+.other-foot{transform:scaleX(-1)}
+.lesson-heading p{margin:0;font-size:.96rem}
 figcaption{font-size:1.12rem;font-weight:800;text-align:center;margin-top:8px;line-height:1.26}
 .wide{max-width:520px;margin:0 auto 16px}
 .tip{font-size:1.02rem;font-weight:650;max-width:460px;margin:24px auto;text-align:center}
