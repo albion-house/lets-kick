@@ -3,63 +3,83 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f9edcc">
-<meta name="description" content="One little bag, a whole bunch of ways to play. A pocket-sized field guide to footbag tricks and circle games.">
-<title>Let's Kick! · A pocket guide to footbag</title>
+<meta name="theme-color" content="#f8efd8">
+<meta name="description" content="Catch a footbag on your toe, learn to control it, and pass it to a friend.">
+<title>Let’s Kick! · Footbag</title>
 <link rel="icon" href="assets/footbag-logo.png" type="image/png">
 <link rel="stylesheet" href="style.css">
 <script defer src="app.js"></script>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
-<header class="mast"><a class="logo" href="#start" aria-label="Let's Kick home">LET’S<img src="assets/footbag-logo.png" width="38" height="32" alt="">KICK!</a><span>FIELD GUIDE No. 1</span></header>
+<header class="mast">
+  <a href="#map" class="logo" aria-label="Let's Kick trick map">LET’S <img src="assets/footbag-logo.png" width="38" height="32" alt=""> KICK!</a>
+  <a class="map-link" href="#map">Trick map</a>
+</header>
 <main id="main" tabindex="-1">
-<section data-page="start" id="start">
-  <div class="hero">
-    <div class="eyebrow"><span>◎</span> THE POCKET FOOTBAG CLUB</div>
-    <h1><span>Let's</span> <em>kick!</em></h1>
-    <p class="lead">One little bag. A whole bunch of ways to play.</p>
-    <img class="hero-art" src="assets/group-play.png" width="1254" height="1254" alt="Three friends smile and play footbag together, taking turns kicking a small soft blue-and-white bag.">
-    <div class="primary-actions"><a class="btn yellow" href="#tricks"><span aria-hidden="true">▶</span> Learn a trick</a><a class="btn blue" href="#together"><span aria-hidden="true">◎</span> Play together</a></div>
-    <p class="aside-note">No scoreboards. No fancy gear. Just a little practice and some friends.</p>
-  </div>
-  <div class="paper intro"><span class="label">THE FIRST RULE</span><h2>Make room for everyone.</h2><p>Find a clear, flat spot. Put your phone down between rounds. Give each other a chance, celebrate the tiny wins, and laugh when the bag hits the ground.</p><a href="#together">Try a full circle ↗</a></div>
-</section>
-<section data-page="tricks" id="tricks" hidden>
-  <div class="heading"><span class="label">CHAPTER 1 · TRICKS</span><h1>Try a trick.</h1><p class="lead">Start with the basics. Your first catch is a real win!</p></div>
-  <div class="paper lesson"><span class="badge">01 · START HERE</span><h2>The toe stall</h2><p>Catch the bag on the top of your shoe. The secret is to give a little with your foot so the bag doesn't bounce.</p>
-    <a class="comic-link" href="assets/toe-stall.png" target="_blank" rel="noopener"><img src="assets/toe-stall.png" width="1752" height="897" alt="Three-panel toe stall comic: drop, cushion, balance." loading="lazy"><span>Tap for the full-size comic ↗</span></a>
-    <ol class="steps"><li><strong>Drop.</strong> Stand on one leg. Hold the bag above your other shoe and let it fall.</li><li><strong>Cushion.</strong> Raise your toes slightly. Lower your shoe as the bag lands.</li><li><strong>Balance.</strong> Hold the bag still for a count of two. Try the other foot!</li></ol>
-    <button class="btn yellow" data-check="toe">Mark tried</button>
-  </div>
-  <article class="paper lesson"><span class="badge">02 · ONE TOUCH</span><h2>The inside kick</h2><p>Drop the bag beside your shoe. Turn your knee outward and lift the inside edge of your foot to meet it. Tap it gently up. Catch it with your hand and reset.</p><button class="btn yellow" data-check="inside">Mark tried</button></article>
-  <article class="paper lesson"><span class="badge">03 · TWO SIDES</span><h2>Switch feet</h2><p>Kick once with your right foot, then try your left. Let it drop and reset if you need to. Try two consecutive touches without using your hands.</p><button class="btn yellow" data-check="switch">Mark tried</button></article>
-  <p class="aside-note">You don't need to master these before playing with a friend. <a href="#together">Go make a circle.</a></p>
-</section>
-<section data-page="together" id="together" hidden>
-  <div class="heading"><span class="label">CHAPTER 2 · THE CIRCLE</span><h1>Make a circle.</h1><p class="lead">Pass the bag around the circle.</p></div>
-  <article class="paper lesson circle"><img class="circle-diagram" src="assets/circle-play.png" width="1536" height="1024" loading="lazy" alt="Three friends stand in a circle. One kicks a soft footbag toward another, with a dotted arrow showing the pass."><ol class="steps"><li><strong>Make space.</strong> Two or more people spread out just a little.</li><li><strong>Pass the bag.</strong> Start with a gentle hand toss if you like. Aim for the next person's feet.</li><li><strong>Try a full circle.</strong> Every player touches it before it hits the ground. No one gets left out!</li></ol><div class="note"><b>House rule:</b> For beginners, allow a catch and restart or one bounce. Change the rules until everyone can join.</div><a class="btn blue" href="#challenges">Start a challenge</a></article>
-  <article class="paper lesson"><span class="badge">SIDE QUEST</span><h2>Teach each other.</h2><p>One player shows a kick or stall. The next player tries it, adds a little variation, and shows the group. Give each trick a ridiculous name!</p><button class="btn yellow" data-check="invent">Mark tried</button></article>
-</section>
-<section data-page="challenges" id="challenges" hidden>
-  <div class="heading"><span class="label">CHAPTER 3 · CHALLENGES</span><h1>Your next challenge.</h1><p class="lead">Pick one goal together and see how far you get. Check it off when you've tried it.</p></div>
-  <div class="challenge-list">
-    <button class="challenge paper" data-check="three"><span class="challenge-icon">✦</span><span><strong>Three touches</strong><small>Take turns; count three kicks before a drop.</small></span><span class="check" aria-hidden="true"></span></button>
-    <button class="challenge paper" data-check="circle"><span class="challenge-icon">◎</span><span><strong>A full circle</strong><small>Pass the bag to every player. Team win!</small></span><span class="check" aria-hidden="true"></span></button>
-    <button class="challenge paper" data-check="invent"><span class="challenge-icon">✎</span><span><strong>Invent a trick</strong><small>Give your new move a name, then teach it.</small></span><span class="check" aria-hidden="true"></span></button>
-    <button class="challenge paper" data-check="long"><span class="challenge-icon">↻</span><span><strong>Keep it up</strong><small>Beat your own group record by one touch.</small></span><span class="check" aria-hidden="true"></span></button>
-    <p class="aside-note">You're not competing with anyone except your past selves.</p>
-    <button class="text-btn" id="reset">Clear my checkmarks</button>
-  </div>
-</section>
-<footer>Made for pass-it-on play · <a href="https://github.com/albion-house/lets-kick">Albion House</a><br><small>Your checkmarks stay on this device. No accounts or tracking.</small></footer>
+  <section data-page="map" id="map">
+    <div class="cover">
+      <h1>Catch it on your shoe.</h1>
+      <img class="cast art" src="assets/cast.png" width="1536" height="1024" alt="A group of eight fictional friends, from children to older teens, gathers to practice footbag.">
+      <a class="start" href="#stall">Start with a toe stall <span aria-hidden="true">→</span></a>
+    </div>
+    <h2 class="map-title">Trick map</h2>
+    <div class="tree" aria-label="Toe stall leads to both feet or pop and catch; both lead to circle play.">
+      <a class="node root-node" href="#stall">
+        <img src="assets/stall-balance.png" width="616" height="735" alt="Footbag balanced on top of shoe.">
+        <strong>Toe stall</strong>
+      </a>
+      <div class="fork" aria-hidden="true"></div>
+      <div class="branches">
+        <a class="node branch" href="#both"><img src="assets/control-switch.png" width="467" height="900" alt="A teen balances the bag on a raised shoe."><strong>Both feet</strong></a>
+        <a class="node branch" href="#pop"><img src="assets/control-lift.png" width="1024" height="1536" alt="A footbag player controlling a gentle lift."><strong>Pop &amp; catch</strong></a>
+      </div>
+      <div class="join" aria-hidden="true"></div>
+      <a class="node end-node" href="#circle"><img src="assets/circle-play.png" width="1536" height="1024" alt="Friends passing the footbag around the circle."><strong>Play in a circle</strong></a>
+    </div>
+  </section>
+
+  <section data-page="stall" id="stall" hidden>
+    <div class="lesson-heading"><a href="#map" class="back">← Trick map</a><h1>Toe stall</h1></div>
+    <div class="panels">
+      <figure><img src="assets/stall-drop.png" width="568" height="735" alt="Player raises one foot and drops a footbag toward the top of the shoe."><figcaption>Drop it above your toes.</figcaption></figure>
+      <figure><img src="assets/stall-cushion.png" width="541" height="735" alt="Player lowers the foot as the bag arrives."><figcaption>Lower your foot as it lands.</figcaption></figure>
+      <figure><img src="assets/stall-balance.png" width="616" height="735" alt="The bag is balanced on the top of the shoe."><figcaption>Hold it still.</figcaption></figure>
+    </div>
+    <p class="tip">Keep your toes slightly up.</p>
+    <nav class="next" aria-label="Try next"><a href="#both">Try the other foot →</a><a href="#pop">Pop &amp; catch →</a></nav>
+  </section>
+
+  <section data-page="both" id="both" hidden>
+    <div class="lesson-heading"><a href="#map" class="back">← Trick map</a><h1>Both feet</h1></div>
+    <div class="panels">
+      <figure><img src="assets/control-drop.png" width="452" height="900" alt="A player drops the bag toward the shoe."><figcaption>Drop, cushion, balance.</figcaption></figure>
+      <figure><img src="assets/control-switch.png" width="467" height="900" alt="A different player balances the bag on a raised shoe."><figcaption>Now try the other foot.</figcaption></figure>
+    </div>
+    <p class="tip">Start over with your hands whenever you like.</p>
+    <nav class="next" aria-label="Try next"><a href="#stall">← Toe stall</a><a href="#pop">Pop &amp; catch →</a><a href="#circle">Play in a circle →</a></nav>
+  </section>
+
+  <section data-page="pop" id="pop" hidden>
+    <div class="lesson-heading"><a href="#map" class="back">← Trick map</a><h1>Pop &amp; catch</h1></div>
+    <div class="panels">
+      <figure><img src="assets/stall-balance.png" width="616" height="735" alt="Bag held on the shoe."><figcaption>Start with a toe stall.</figcaption></figure>
+      <figure><img src="assets/control-lift.png" width="1024" height="1536" alt="A teen lifts a footbag gently upward and prepares to catch it."><figcaption>Lift your knee. Pop it up. Catch it in your hand.</figcaption></figure>
+    </div>
+    <p class="tip">Aim low, then a little higher.</p>
+    <nav class="next" aria-label="Try next"><a href="#both">← Both feet</a><a href="#circle">Pass it to a friend →</a></nav>
+  </section>
+
+  <section data-page="circle" id="circle" hidden>
+    <div class="lesson-heading"><a href="#map" class="back">← Trick map</a><h1>Play in a circle</h1></div>
+    <figure class="wide"><img class="art" src="assets/circle-play.png" width="1536" height="1024" alt="One player kicks a footbag to a friend while another awaits their turn."><figcaption>Stall. Look up. Pass.</figcaption></figure>
+    <p class="tip">Pass the bag around the circle. Hands allowed.</p>
+    <img class="art friendly" src="assets/group-play.png" width="1254" height="1254" loading="lazy" alt="A younger player, a teenager, and a friend laugh and watch the footbag.">
+    <p class="tip">Dropped it? Start again.</p>
+    <nav class="next" aria-label="Try next"><a href="#pop">← Pop &amp; catch</a><a href="#map">Trick map →</a></nav>
+  </section>
 </main>
-<nav aria-label="Field guide sections" class="tabs">
-  <a href="#start" data-nav="start"><span aria-hidden="true">⌂</span>Start</a>
-  <a href="#tricks" data-nav="tricks"><span aria-hidden="true">✦</span>Tricks</a>
-  <a href="#together" data-nav="together"><span aria-hidden="true">◎</span>Together</a>
-  <a href="#challenges" data-nav="challenges"><span aria-hidden="true">✓</span>Challenges</a>
-</nav>
-<div class="sr-only" id="announce" role="status" aria-live="polite"></div>
+<footer><a href="https://github.com/albion-house/lets-kick">Albion House</a></footer>
+<noscript><style>section[hidden]{display:block!important}</style></noscript>
 </body>
 </html>
