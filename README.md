@@ -1,6 +1,6 @@
 # Let’s Kick
 
-An illustrated, feet-only guide to footbag pickup, toe stalls and partner serves.
+An illustrated, feet-only guide to serving and stalling a footbag. See [Smart feet](docs/smart-feet.md) for the teaching approach.
 
 - [Play](https://albion-house.github.io/lets-kick/) or open `index.html` locally.
 - [Print the three-page Letter guide](guides/lets-kick-foundations.pdf). Print at actual size.

@@ -32,6 +32,12 @@ img { display: block; max-width: 100%; height: auto; }
 .brand p { margin-top: .4rem; color: var(--red); font-weight: 650; }
 nav, footer { display: flex; gap: 1.15rem; flex-wrap: wrap; }
 nav a { padding-block: .35rem; }
+.introduction {
+  max-width: 44ch;
+  padding-block: 1.45rem;
+  border-bottom: 1px solid var(--line);
+  font: italic clamp(1.16rem, 2.55vw, 1.55rem)/1.3 Georgia, serif;
+}
 .lesson {
   display: grid;
   grid-template-columns: minmax(0, .85fr) minmax(0, 1.3fr);
@@ -41,21 +47,30 @@ nav a { padding-block: .35rem; }
   border-bottom: 1px solid var(--line);
 }
 .lesson h2 { font-size: clamp(2.3rem, 6vw, 4.1rem); letter-spacing: -.035em; }
-.pickup h2 span { display: block; font-size: .53em; margin-top: .3em; letter-spacing: -.015em; }
 .lesson ol { padding-inline-start: 1.25rem; line-height: 1.45; margin: 1.2rem 0; }
 .lesson li { padding-inline-start: .2rem; margin-block: .4rem; }
 .lesson li::marker { color: var(--red); font-weight: 700; }
 .note { border-left: 2px solid var(--red); padding-left: .7rem; max-width: 28ch; }
 .rule {
   border-block: 1px solid var(--red);
-  color: var(--red);
+  margin-top: .95rem;
   padding-block: .55rem;
   line-height: 1.32;
   font-size: .94rem;
 }
-.rule strong { color: var(--ink); font-size: 1.08rem; }
+.rule strong { color: var(--red); margin-right: .3em; }
+.practice, .bag .lesson-copy > p { margin-top: 1rem; }
+.bag figure { max-width: 35rem; }
 figure { min-width: 0; }
 figure img { width: 100%; border-radius: .25rem; }
+.stall-art { position: relative; }
+.cushion-mark {
+  position: absolute;
+  top: 57%;
+  left: 60.7%;
+  color: var(--red);
+  font: 700 clamp(.85rem, 2.2vw, 1.55rem)/1 system-ui, sans-serif;
+}
 figcaption {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -71,7 +86,6 @@ footer { padding-block: 1rem 2rem; justify-content: space-between; }
   .masthead-inner { align-items: start; flex-direction: column; gap: .7rem; padding-top: 1.2rem; }
   .lesson { grid-template-columns: 1fr; row-gap: 1rem; }
   .lesson h2 { font-size: 2.55rem; }
-  .pickup h2 span { display: inline; }
   .lesson ol { margin-block: .75rem; }
 }
 @page { size: letter; margin: .65in; }
@@ -80,6 +94,7 @@ footer { padding-block: 1rem 2rem; justify-content: space-between; }
   .masthead-inner, main { width: 100%; }
   .masthead-inner { padding-block: 0 .24in; }
   .brand img, nav, footer, .skip { display: none; }
+  .introduction { padding-block: .15in; }
   .lesson { display: block; border: 0; padding: 0; margin-top: .35in; break-inside: avoid; }
   .lesson + .lesson { break-before: page; }
   .lesson h2 { font-size: 33pt; }
