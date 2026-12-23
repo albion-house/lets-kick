@@ -39,7 +39,7 @@ test('all local links and image references exist', () => {
 });
 
 test('illustrated stalls are accessible from the guide and open at full size', () => {
-  for (const [id, file] of [['stall', 'fb-toe-stall-v4.webp'], ['side-stall', 'fb-side-stall-v1.webp']]) {
+  for (const [id, file] of [['stall', 'fb-toe-stall-v4.webp'], ['transfer', 'fb-transfer-v1.webp'], ['side-stall', 'fb-side-stall-v2.webp']]) {
     assert(html.includes('href="#' + id + '"'));
     const lesson = html.split('id="' + id + '"')[1].split('</section>')[0];
     assert(lesson.includes('href="assets/' + file + '"'));

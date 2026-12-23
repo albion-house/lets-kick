@@ -64,7 +64,11 @@ nav a { padding-block: .35rem; }
 figure { min-width: 0; }
 figure img { width: 100%; border-radius: .25rem; }
 figure a { display: block; cursor: zoom-in; }
-.side figcaption { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+nav { justify-content: flex-end; }
+@media (max-width: 56rem) {
+  .masthead-inner { align-items: start; flex-direction: column; gap: .75rem; }
+  nav { justify-content: flex-start; }
+}
 .lesson { scroll-margin-top: .6rem; }
 figcaption {
   display: grid;
