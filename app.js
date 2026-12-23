@@ -2,7 +2,7 @@
   const legacyRoutes = new Map([
     ['start', 'map'], ['tricks', 'stall'], ['drop', 'stall'],
     ['trick-map', 'map'], ['challenges', 'map'], ['both', 'stall'],
-    ['pop', 'pickup'], ['together', 'circle'], ['pass', 'circle'],
+    ['pop', 'pickup'], ['together', 'circle'], ['pass', 'circle'], ['serve', 'circle'],
   ]);
 
   function followLegacyRoute() {

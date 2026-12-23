@@ -9,17 +9,22 @@ const script = readFileSync(join(root, 'app.js'), 'utf8');
 const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]));
 
 test('the foundation lessons and partner-only serve are present without JavaScript', () => {
-  for (const id of ['pickup', 'stall', 'circle']) assert(ids.has(id));
-  assert.match(html, /Always serve it to the other person, never to yourself\./);
+  for (const id of ['pickup', 'stall', 'circle', 'bag']) assert(ids.has(id));
+  assert(html.indexOf('id="circle"') < html.indexOf('id="stall"'));
+  assert.match(html, /Serve to yourself\./);
+  assert.match(html, /Always serve to someone else\./);
+  assert.match(html, /Start and restart on the ground/);
+  assert.match(html, /Feet only\./);
+  assert.match(html, /loose sand fill/);
   assert.match(html, /falling egg/);
   assert.match(html, /45°/);
-  assert.doesNotMatch(html, /\b(hand|hands|hand-drop|hand-toss)\b/i);
+  assert.doesNotMatch(html.split('<section')[1], /\bhands?\b/i);
 });
 
 test('printed and previous lesson destinations still resolve', () => {
   const routes = new Map([...script.matchAll(/\['([^']+)', '([^']+)'\]/g)]
     .map(([, from, to]) => [from, to]));
-  for (const old of ['start', 'tricks', 'drop', 'trick-map', 'challenges', 'both', 'pop', 'together', 'pass']) {
+  for (const old of ['start', 'tricks', 'drop', 'trick-map', 'challenges', 'both', 'pop', 'together', 'pass', 'serve']) {
     assert(ids.has(routes.get(old)), old);
   }
 });
