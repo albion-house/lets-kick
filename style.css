@@ -63,14 +63,9 @@ nav a { padding-block: .35rem; }
 .bag figure { max-width: 35rem; }
 figure { min-width: 0; }
 figure img { width: 100%; border-radius: .25rem; }
-.stall-art { position: relative; }
-.cushion-mark {
-  position: absolute;
-  top: 57%;
-  left: 60.7%;
-  color: var(--red);
-  font: 700 clamp(.85rem, 2.2vw, 1.55rem)/1 system-ui, sans-serif;
-}
+figure a { display: block; cursor: zoom-in; }
+.side figcaption { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.lesson { scroll-margin-top: .6rem; }
 figcaption {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -84,6 +79,7 @@ figcaption {
 footer { padding-block: 1rem 2rem; justify-content: space-between; }
 @media (max-width: 42rem) {
   .masthead-inner { align-items: start; flex-direction: column; gap: .7rem; padding-top: 1.2rem; }
+  nav { gap: .35rem 1rem; }
   .lesson { grid-template-columns: 1fr; row-gap: 1rem; }
   .lesson h2 { font-size: 2.55rem; }
   .lesson ol { margin-block: .75rem; }

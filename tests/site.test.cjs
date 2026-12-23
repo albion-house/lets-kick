@@ -37,3 +37,13 @@ test('all local links and image references exist', () => {
   const proof = readFileSync(join(root, 'guides', 'lets-kick-foundations.pdf'));
   assert.equal(proof.subarray(0, 4).toString(), '%PDF');
 });
+
+test('illustrated stalls are accessible from the guide and open at full size', () => {
+  for (const [id, file] of [['stall', 'fb-toe-stall-v4.webp'], ['side-stall', 'fb-side-stall-v1.webp']]) {
+    assert(html.includes('href="#' + id + '"'));
+    const lesson = html.split('id="' + id + '"')[1].split('</section>')[0];
+    assert(lesson.includes('href="assets/' + file + '"'));
+    assert(lesson.includes('src="assets/' + file + '"'));
+    assert.match(lesson, /alt="[^"]+"/);
+  }
+});
