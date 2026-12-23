@@ -1,18 +1,15 @@
 (() => {
-  "use strict";
-  const pages = Array.from(document.querySelectorAll("[data-page]"));
-  const aliases = {start: "map", tricks: "stall", together: "circle", challenges: "map"};
-  let first = true;
-  function route() {
-    const slug = location.hash.slice(1);
-    if (slug === "main") return;
-    const candidate = aliases[slug] || slug;
-    const selected = pages.some(p => p.dataset.page === candidate) ? candidate : "map";
-    for (const page of pages) page.hidden = page.dataset.page !== selected;
-    window.scrollTo({top: 0, behavior: "instant"});
-    if (!first) document.getElementById("main").focus({preventScroll: true});
-    first = false;
+  const legacyRoutes = new Map([
+    ['start', 'map'], ['tricks', 'stall'], ['drop', 'stall'],
+    ['trick-map', 'map'], ['challenges', 'map'], ['both', 'stall'],
+    ['pop', 'pickup'], ['together', 'circle'], ['pass', 'circle'],
+  ]);
+
+  function followLegacyRoute() {
+    const target = legacyRoutes.get(location.hash.slice(1));
+    if (target) document.getElementById(target).scrollIntoView();
   }
-  window.addEventListener("hashchange", route);
-  route();
+
+  window.addEventListener('hashchange', followLegacyRoute);
+  window.addEventListener('load', followLegacyRoute, { once: true });
 })();
