@@ -38,8 +38,10 @@ test('all local links and image references exist', () => {
   assert.equal(proof.subarray(0, 4).toString(), '%PDF');
 });
 
-test('illustrated stalls are accessible from the guide and open at full size', () => {
-  for (const [id, file] of [['stall', 'fb-toe-stall-v4.webp'], ['transfer', 'fb-transfer-v1.webp'], ['side-stall', 'fb-side-stall-v2.webp']]) {
+test('illustrated tricks are accessible from the guide and open at full size', () => {
+  for (const [id, file] of [['stall', 'fb-toe-stall-v4.webp'], ['transfer', 'fb-transfer-v1.webp'], ['side-stall', 'fb-side-stall-v2.webp'],
+    ['circle', 'fb-toe-serve-v2.webp'], ['inside-kick', 'fb-inside-kick-v1.webp'],
+    ['pendulum', 'fb-pendulum-v1.webp'], ['around-the-world', 'fb-around-v1.webp']]) {
     assert(html.includes('href="#' + id + '"'));
     const lesson = html.split('id="' + id + '"')[1].split('</section>')[0];
     assert(lesson.includes('href="assets/' + file + '"'));
@@ -50,7 +52,7 @@ test('illustrated stalls are accessible from the guide and open at full size', (
 
 test('each trick has three cues and a direct link', () => {
   const moves = html.split('<section').slice(1).filter(s => !s.includes('class="lesson bag"'));
-  assert(moves.length >= 6);
+  assert(moves.length >= 7);
   for (const section of moves) {
     const id = section.match(/id="([^"]+)"/)[1];
     assert(html.includes('href="#' + id + '"'));
