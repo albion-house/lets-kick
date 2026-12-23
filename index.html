@@ -1,85 +1,78 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f8efd8">
-<meta name="description" content="Catch a footbag on your toe, learn to control it, and pass it to a friend.">
-<title>Let’s Kick! · Footbag</title>
-<link rel="icon" href="assets/footbag-logo.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=4">
-<script defer src="app.js?v=3"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Three illustrated footbag lessons. Roll it onto your toe, soften a stall, and serve to a partner.">
+  <meta name="theme-color" content="#f5eddb">
+  <title>Let’s Kick! · Footbag</title>
+  <link rel="icon" href="assets/footbag-logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css?v=feet-only-1">
+  <script src="app.js?v=feet-only-1" defer></script>
 </head>
 <body>
-<a href="#main" class="skip">Skip to content</a>
-<header class="mast">
-  <a href="#map" class="logo" aria-label="Let's Kick trick map">LET’S <img src="assets/footbag-logo.png" width="38" height="32" alt=""> KICK!</a>
-  <a class="map-link" href="#map">Trick map</a>
+<a class="skip" href="#main">Skip to lessons</a>
+<header class="masthead" id="map">
+  <div class="masthead-inner">
+    <div class="brand">
+      <img src="assets/footbag-logo.png" width="66" height="66" alt="">
+      <div><h1>Let’s Kick!</h1><p>Footbag field guide</p></div>
+    </div>
+    <nav aria-label="Lessons">
+      <a href="#pickup">Pick up</a>
+      <a href="#stall">Toe stall</a>
+      <a href="#circle">Toe serve</a>
+    </nav>
+  </div>
 </header>
 <main id="main" tabindex="-1">
-  <section data-page="map" id="map">
-    <div class="cover">
-      <h1>Catch it on your shoe.</h1>
-      <img class="cast art" src="assets/cast.png" width="1536" height="1024" alt="A group of eight fictional friends, from children to older teens, gathers to practice footbag.">
-      <a class="start" href="#stall">Start with a toe stall <span aria-hidden="true">→</span></a>
+  <section class="lesson pickup" id="pickup" aria-labelledby="pickup-title">
+    <div class="lesson-copy">
+      <h2 id="pickup-title">Pick up<span> with your feet</span></h2>
+      <ol>
+        <li>Put one toe beside the bag.</li>
+        <li>Roll the bag onto that toe with your other foot.</li>
+        <li>Plant the rolling foot. Lift the bag.</li>
+      </ol>
+      <p class="note">Roll the bag gently without squeezing it.</p>
     </div>
-    <h2 class="map-title">Trick map</h2>
-    <div class="tree" aria-label="Toe stall leads to both feet or pop and catch; both lead to circle play.">
-      <a class="node root-node" href="#stall">
-        <img src="assets/stall-balance.png" width="616" height="735" alt="Footbag balanced on top of shoe.">
-        <strong>Toe stall</strong>
-      </a>
-      <div class="fork" aria-hidden="true"></div>
-      <div class="branches">
-        <a class="node branch" href="#both"><img src="assets/control-switch.png" width="467" height="900" alt="A teen balances the bag on a raised shoe."><strong>Both feet</strong></a>
-        <a class="node branch" href="#pop"><img src="assets/control-lift.png" width="1024" height="1536" alt="A footbag player controlling a gentle lift."><strong>Pop &amp; catch</strong></a>
-      </div>
-      <div class="join" aria-hidden="true"></div>
-      <a class="node end-node" href="#circle"><img src="assets/circle-play.png" width="1536" height="1024" alt="Friends passing the footbag around the circle."><strong>Play in a circle</strong></a>
-    </div>
+    <figure>
+      <img src="assets/fb-pickup-v1.webp" width="1774" height="887" alt="A foot guides the bag from the floor onto the other shoe. The bag balances on top as the receiving shoe lifts.">
+    </figure>
   </section>
-
-  <section data-page="stall" id="stall" hidden>
-    <div class="lesson-heading"><a href="#map" class="back">← Trick map</a><h1>Toe stall</h1><p>Find a flat, clear spot.</p></div>
-    <div class="panels">
-      <figure><img src="assets/stall-drop.png" width="568" height="735" alt="Player raises one foot and drops a footbag toward the top of the shoe."><figcaption>Drop it above your toes.</figcaption></figure>
-      <figure><img src="assets/stall-cushion.png" width="541" height="735" alt="Player lowers the foot as the bag arrives."><figcaption>Lower your foot as it lands.</figcaption></figure>
-      <figure><img src="assets/stall-balance.png" width="616" height="735" alt="The bag is balanced on the top of the shoe."><figcaption>Hold it still.</figcaption></figure>
+  <section class="lesson stall" id="stall" aria-labelledby="stall-title">
+    <div class="lesson-copy">
+      <h2 id="stall-title">Toe stall</h2>
+      <ol>
+        <li>Lift the bag a little from your toe.</li>
+        <li>Bend your receiving knee about 45°.</li>
+        <li>Catch it on top of your toe. Lower your foot as it lands.</li>
+      </ol>
+      <p class="note">Think of a falling egg. Move down with it to soften the catch.</p>
     </div>
-    <p class="tip">Keep your toes slightly up.</p>
-    <nav class="next" aria-label="Try next"><a href="#both">Try the other foot →</a><a href="#pop">Pop &amp; catch →</a></nav>
+    <figure>
+      <img src="assets/fb-toe-stall-v2.webp" width="2172" height="724" alt="A bag drops, touches the top of the raised shoe, and rests there as the foot lowers. The other shoe stays planted.">
+      <figcaption><span>Drop</span><span>Soften</span><span>Hold</span></figcaption>
+    </figure>
   </section>
-
-  <section data-page="both" id="both" hidden>
-    <div class="lesson-heading"><a href="#map" class="back">← Trick map</a><h1>Both feet</h1></div>
-    <div class="panels">
-      <figure><img src="assets/control-drop.png" width="452" height="900" alt="A player drops the bag toward the shoe."><figcaption>Drop, cushion, balance.</figcaption></figure>
-      <figure><img class="other-foot" src="assets/control-switch.png" width="467" height="900" alt="A different player balances the bag on the other foot."><figcaption>Now try the other foot.</figcaption></figure>
+  <section class="lesson serve" id="circle" aria-labelledby="circle-title">
+    <div class="lesson-copy">
+      <h2 id="circle-title">Toe serve</h2>
+      <ol>
+        <li>Balance the bag on your toe.</li>
+        <li>Look at your partner. Lift your toe to send it their way.</li>
+        <li>If it drops, pick it up with your feet and serve again.</li>
+      </ol>
+      <p class="rule">Our rule<br><strong>Always serve it to the other person, never to yourself.</strong></p>
     </div>
-    <p class="tip">Start over with your hands whenever you like.</p>
-    <nav class="next" aria-label="Try next"><a href="#stall">← Toe stall</a><a href="#pop">Pop &amp; catch →</a><a href="#circle">Play in a circle →</a></nav>
-  </section>
-
-  <section data-page="pop" id="pop" hidden>
-    <div class="lesson-heading"><a href="#map" class="back">← Trick map</a><h1>Pop &amp; catch</h1></div>
-    <div class="panels">
-      <figure><img src="assets/stall-balance.png" width="616" height="735" alt="Bag held on the shoe."><figcaption>Start with a toe stall.</figcaption></figure>
-      <figure><img src="assets/control-lift.png" width="1024" height="1536" alt="A teen lifts a footbag gently upward and prepares to catch it."><figcaption>Lift your knee. Pop it up. Catch it in your hand.</figcaption></figure>
-    </div>
-    <p class="tip">Aim low, then a little higher.</p>
-    <nav class="next" aria-label="Try next"><a href="#both">← Both feet</a><a href="#circle">Pass it to a friend →</a></nav>
-  </section>
-
-  <section data-page="circle" id="circle" hidden>
-    <div class="lesson-heading"><a href="#map" class="back">← Trick map</a><h1>Play in a circle</h1></div>
-    <figure class="wide"><img class="art" src="assets/circle-play.png" width="1536" height="1024" alt="One player kicks a footbag to a friend while another awaits their turn."><figcaption>Stall. Look up. Pass.</figcaption></figure>
-    <p class="tip">Pass the bag around the circle. Hands allowed.</p>
-    <img class="art friendly" src="assets/group-play.png" width="1254" height="1254" loading="lazy" alt="A younger player, a teenager, and a friend laugh and watch the footbag.">
-    <p class="tip">Dropped it? Start again.</p>
-    <nav class="next" aria-label="Try next"><a href="#pop">← Pop &amp; catch</a><a href="#map">Trick map →</a></nav>
+    <figure>
+      <img src="assets/fb-toe-serve-v1.webp" width="1752" height="897" alt="From a raised toe, one player sends the bag toward a partner who is ready to receive it.">
+    </figure>
   </section>
 </main>
-<footer><a href="https://github.com/albion-house/lets-kick">Albion House</a></footer>
-<noscript><style>section[hidden]{display:block!important}</style></noscript>
+<footer>
+  <a href="#map">Back to top ↑</a>
+  <a href="guides/lets-kick-foundations.pdf">Print the guide (PDF)</a>
+</footer>
 </body>
 </html>
