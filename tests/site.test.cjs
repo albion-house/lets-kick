@@ -47,3 +47,15 @@ test('illustrated stalls are accessible from the guide and open at full size', (
     assert.match(lesson, /alt="[^"]+"/);
   }
 });
+
+test('each trick has three cues and a direct link', () => {
+  const moves = html.split('<section').slice(1).filter(s => !s.includes('class="lesson bag"'));
+  assert(moves.length >= 6);
+  for (const section of moves) {
+    const id = section.match(/id="([^"]+)"/)[1];
+    assert(html.includes('href="#' + id + '"'));
+    assert.equal(section.match(/<li>/g).length, 3);
+    assert.equal(section.match(/<span>/g).length, 3);
+  }
+  assert(!html.includes('.mp4'));
+});

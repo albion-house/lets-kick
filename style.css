@@ -64,8 +64,10 @@ nav a { padding-block: .35rem; }
 figure { min-width: 0; }
 figure img { width: 100%; border-radius: .25rem; }
 figure a { display: block; cursor: zoom-in; }
-nav { justify-content: flex-end; }
-@media (max-width: 56rem) {
+nav { justify-content: flex-end; max-width: 39rem; row-gap: .2rem; }
+.brand { flex-shrink: 0; }
+.lesson h2 { text-wrap: balance; }
+@media (max-width: 64rem) {
   .masthead-inner { align-items: start; flex-direction: column; gap: .75rem; }
   nav { justify-content: flex-start; }
 }
