@@ -61,3 +61,13 @@ test('each trick has three cues and a direct link', () => {
   }
   assert(!html.includes('.mp4'));
 });
+
+test('the reader pairs three named poses with each three-panel image', () => {
+  assert.match(html, /<dialog id="reader"/);
+  for (const section of html.split('<section').slice(1).filter(s => s.includes('figcaption'))) {
+    assert.equal(section.match(/<span>[^<]+<\/span>/g).length, 3);
+    const [, width, height] = section.match(/width="(\d+)" height="(\d+)"/);
+    assert([1, 2].includes(Number(height) * 3 / Number(width)));
+    assert(section.includes('aria-label="Enlarge'));
+  }
+});

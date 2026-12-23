@@ -111,3 +111,49 @@ footer { padding-block: 1rem 2rem; justify-content: space-between; }
   .lesson figure { margin: .25in 0 0; }
   .lesson figure img { max-height: 4.35in; width: 100%; object-fit: contain; object-position: left center; }
 }
+
+/* Keep the whole strip visible in print, and offer close-ups on small screens. */
+button { cursor: pointer; font: inherit; color: inherit; }
+button:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+figcaption button {
+  width: 100%;
+  min-height: 44px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+  text-decoration-thickness: 1px;
+}
+figcaption button:hover { background: #ede1c6; }
+dialog:not([open]) { display: none; }
+html:has(dialog[open]) { overflow: hidden; }
+dialog {
+  width: min(94vw, 31rem);
+  max-width: 100%;
+  max-height: 96vh;
+  max-height: 96dvh;
+  overflow: auto;
+  border: 2px solid var(--ink);
+  border-radius: .65rem;
+  color: var(--ink);
+  background: var(--paper);
+  padding: .8rem 1rem 1rem;
+}
+dialog::backdrop { background: rgb(17 33 31 / 76%); }
+.reader-bar { display: flex; align-items: center; justify-content: space-between; gap: .4rem; margin-bottom: .7rem; }
+.reader-bar h2 { font-size: clamp(1.32rem, 5.8vw, 1.9rem); }
+.done, .poses button { border: 1px solid var(--ink); min-height: 44px; border-radius: .4rem; font-weight: bold; }
+.done { background: var(--ink); color: white; padding-inline: .8rem; }
+.frame { width: min(100%, 26vh); width: min(100%, 26dvh); margin: auto; overflow: hidden; touch-action: pan-y pinch-zoom; }
+.frame.square { width: min(100%, 52vh); width: min(100%, 52dvh); }
+.frame img { width: 300%; max-width: none; }
+.poses { display: grid; grid-template-columns: repeat(3, 1fr); gap: .35rem; margin: .8rem 0 .6rem; }
+.poses button { padding: .2rem; font-size: .93rem; background: #fff9eb; }
+.poses [aria-pressed=true] { background: var(--red); border-color: var(--red); color: white; }
+.cue { min-height: 4.5em; }
+.whole { display: inline-block; margin-top: .35rem; font-size: .9rem; color: var(--red); }
+@media print {
+  dialog, dialog[open] { display: none; }
+  figcaption button { min-height: auto; text-decoration: none; }
+}
